@@ -1,5 +1,3 @@
-## Making my own commands, a step by step walkthrough!
-
 ### What are they made of, exactly?
 Commands are defined as valid JavaScript objects with their own sub-variables and sub-methods.
 
