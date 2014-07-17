@@ -1,5 +1,5 @@
 ### What are they made of, exactly?
-Commands are defined as valid JavaScript objects with their own sub-variables and sub-methods.
+Commands are defined as valid JavaScript objects with their own properties methods.
 
 ### And how do I add them?
 They are all part of one array. This makes them iterable and facilitates adding, modifying or simply using them!
