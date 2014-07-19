@@ -75,7 +75,7 @@ Finally, the function named "help" is a self-contained how-to on the usage of th
 }
 ```
 
-The parser runs this if "help" is specified as a parameter.
+The parser runs this if "help" is specified as a parameter. This means that "help" is a PROTECTED parameter and is managed by the parser ONLY (unless you modify its behaviour, which is fine with me)
 
 ### And how should it look, in the end?
 ```JavaScript
