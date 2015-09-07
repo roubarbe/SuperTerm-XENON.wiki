@@ -5,7 +5,7 @@ Commands are defined as valid JavaScript objects with their own properties and m
 They are all part of one array. This makes them iterable and facilitates adding, modifying or simply using them!
 
 ### Alright... Now how do I make one, exactly?
-Let's take the example command: "help". See [stxenon.js](https://github.com/roubarbe/SuperTerm-XENON/blob/master/scripts/stxenon.js) more examples in a "live" environment.
+Let's take the example command: "help". See [stxenon.js](https://github.com/roubarbe/SuperTerm-XENON/blob/master/scripts/stxenon.js) for more examples in a "live" environment.
 
 First, we have to name it:
  
