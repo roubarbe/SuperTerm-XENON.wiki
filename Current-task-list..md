@@ -1,10 +1,8 @@
 ##Task list:
 ###What needs to be worked on, next
 
-1: Compatibility for pasting content
+1: Better mobile compatibility
 
-2: Better mobile compatibility
+2: HTTP Requests Handling
 
-3: HTTP Requests Handling
-
-4: Piping commands
+3: Piping commands
