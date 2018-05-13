@@ -1,5 +1,5 @@
-##Task list:
-###What needs to be worked on, next
+## Task list:
+### What needs to be worked on, next
 
 1: Better mobile compatibility
 
